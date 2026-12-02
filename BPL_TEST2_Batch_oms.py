@@ -6,6 +6,7 @@
 # 2026-10-09 - Change to FMU  made in Ubuntu 24.04 and back to 22.04
 # 2026-11-10 - Use the dictionar timeDiscreteState temporarily to provide continuos time states and values
 # 2026-11-13 - Just move the defintion of options
+# 2026-12-02 - Now timeDiscreteState is back to {} and fmu_explore_oms got its proper initialization of stateValue
 #------------------------------------------------------------------------------------------------------------------
 
 #------------------------------------------------------------------------------------------------------------------
@@ -62,7 +63,7 @@ simulationTime = 5.0
 options = []
 
 # Dictionary of time discrete states
-timeDiscreteStates = {'bioreactor.V':1.0, 'bioreactor.m[1]':1, 'bioreactor.m[2]':10} 
+timeDiscreteStates = {} 
 
 # Define a minimal compoent list of the model as a starting point for describe('parts')
 component_list_minimum = ['bioreactor', 'bioreactor.culture']
