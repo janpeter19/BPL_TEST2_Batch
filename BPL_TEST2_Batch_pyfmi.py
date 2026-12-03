@@ -9,7 +9,7 @@
 # 2026-09-14 - Move definition of stateValue to the fmu_explore_pyfmi module ver 1.2.0
 # 2026-09-17 - Decrease the framework to what is necessary and move matlotlib to the other setup-file
 # 2026-09-21 - Change indentaiton from 3 spaces to 4
-# 2026-12-03 - Take away making a model and done at class initiation
+# 2026-12-03 - Keep model just for makeing option, and extract MSL_usage, MSL_version, and BPL_version
 #------------------------------------------------------------------------------------------------------------------
 
 #------------------------------------------------------------------------------------------------------------------
@@ -19,7 +19,7 @@
 # Setup framework
 import platform
 import locale
-#from pyfmi import load_fmu
+from pyfmi import load_fmu
 
 # Set the environment - for Linux a JSON-file in the FMU is read
 if platform.system() == 'Linux': 
@@ -35,7 +35,7 @@ if platform.system() == 'Windows':
     flag_vendor = 'JM'
     flag_type = 'CS'
     fmu_model ='BPL_TEST2_Batch_windows_jm_cs.fmu'
-#    model = load_fmu(fmu_model, log_level=0)
+    model = load_fmu(fmu_model, log_level=0)
 elif platform.system() == 'Linux':
     flag_vendor = 'OM'
     flag_type = 'ME'
@@ -43,10 +43,10 @@ elif platform.system() == 'Linux':
         print('Linux - run FMU pre-compiled OpenModelica')
         if flag_type in ['CS','cs']:
             fmu_model ='BPL_TEST2_Batch_linux_om_cs.fmu'
-#            model = load_fmu(fmu_model, log_level=0)
+            model = load_fmu(fmu_model, log_level=0)
         if flag_type in ['ME','me']:
             fmu_model ='BPL_TEST2_Batch_linux_om_me.fmu'
-#            model = load_fmu(fmu_model, log_level=0)
+            model = load_fmu(fmu_model, log_level=0)
     else:
         print('There is no FMU for this platform')
 
