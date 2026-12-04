@@ -10,6 +10,7 @@
 # 2026-09-21 - Change indentaiton from 3 spaces to 4
 # 2026-10-16 - Added clean-up section at the end
 # 2026-12-03 - Adjusted clean-up list - added component_list_minimum
+# 2026-12-04 - Change to time_discrete_states
 #------------------------------------------------------------------------------------------------------------------
 
 #--------------------------------------------------------------------------------------------------
@@ -121,6 +122,6 @@ FMU_explore_info()
 del parValue, parLocation, parCheck
 del fmu_model, fmu_process_diagram, component_list_minimum
 del MSL_usage, MSL_version, BPL_version
-del opts_std, simulationTime, timeDiscreteStates
+del opts_std, simulationTime, time_discrete_states
 del flag_type, flag_vendor
 del lines
