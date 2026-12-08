@@ -9,7 +9,7 @@
 # 2026-09-14 - Move definition of stateValue to the fmu_explore_pyfmi module ver 1.2.0
 # 2026-09-17 - Decrease the framework to what is necessary and move matlotlib to the other setup-file
 # 2026-09-21 - Change indentaiton from 3 spaces to 4
-# 2026-12-03 - Keep model just for makeing option, and extract MSL_usage, MSL_version, and BPL_version
+# 2026-12-03 - Keep model just for making option, and extract MSL_usage, MSL_version, and BPL_version
 # 2026-12-04 - Change to time_discrete_states
 #------------------------------------------------------------------------------------------------------------------
 
@@ -132,6 +132,7 @@ ax = []
 
 # Create list of pens for the diagrams
 lines = ['-','--',':','-.']
+
 
 #------------------------------------------------------------------------------------------------------------------
 #  Clean-up
