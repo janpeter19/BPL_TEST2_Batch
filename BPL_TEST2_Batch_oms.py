@@ -7,6 +7,7 @@
 # 2026-11-10 - Use the dictionar timeDiscreteState temporarily to provide continuos time states and values
 # 2026-11-13 - Just move the defintion of options
 # 2026-12-02 - Now timeDiscreteState is back to {} and fmu_explore_oms got its proper initialization of stateValue
+# 2026-12-09 - Change to time_discrete_states
 #------------------------------------------------------------------------------------------------------------------
 
 #------------------------------------------------------------------------------------------------------------------
@@ -63,7 +64,7 @@ simulationTime = 5.0
 options = []
 
 # Dictionary of time discrete states
-timeDiscreteStates = {} 
+time_discrete_states = {} 
 
 # Define a minimal compoent list of the model as a starting point for describe('parts')
 component_list_minimum = ['bioreactor', 'bioreactor.culture']
